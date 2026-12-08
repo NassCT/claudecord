@@ -42,12 +42,12 @@ Comme Discord, Claudecord existe en quatre thèmes, plus une option de synchroni
 
 Accents dans toutes les variantes : blurple `#5865F2`, rouge `#F23F43`, vert `#23A55A`, jaune `#F0B232`, rose `#EB459E` (aussi utilisés pour la coloration du code).
 
-Les réponses sont à plat en sans-serif 16 pt ; tes messages ressortent dans une bulle encadrée de blurple, et les appels d'outils sont dans des encadrés façon embed.
+Les réponses sont à plat, en sans-serif à la taille de l'app ; tes messages ressortent dans une bulle encadrée de blurple, et les appels d'outils sont dans des encadrés façon embed.
 
 ## Détails
 
 - **Couleurs Git** de Discord : vert pour les lignes ajoutées, rouge pour les supprimées, jaune pour les modifiées, blurple pour les fusions.
-- **Titres façon Discord** : en gras et un peu plus grands, comme les titres Markdown de Discord.
+- **Titres façon Discord** : en gras, comme les titres Markdown de Discord. Les tailles de texte restent celles de l'app.
 - **Indicateur de saisie** : pendant que Claude travaille, l'app de bureau affiche les trois points animés de Discord et « **Claude** is typing… » (ou « is thinking… ») ; pendant un outil, il affiche le texte de l'app après Claude, par exemple « **Claude** · Lecture de preview.png… ».
 - L'indicateur est en anglais par défaut : `/claudecord fr` le passe en français (« est en train d'écrire… », « réfléchit… »), `/claudecord en` le remet en anglais.
 

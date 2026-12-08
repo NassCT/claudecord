@@ -42,12 +42,12 @@ Like Discord, Claudecord comes in four themes, plus a sync option:
 
 Accents in every variant: blurple `#5865F2`, red `#F23F43`, green `#23A55A`, yellow `#F0B232`, pink `#EB459E` (also used for code highlighting).
 
-Replies are flat, in a 16 pt sans-serif; your own messages stand out in a blurple-framed bubble, and tool calls sit in embed-style boxes.
+Replies are flat, in a sans-serif at the app's own size; your own messages stand out in a blurple-framed bubble, and tool calls sit in embed-style boxes.
 
 ## Details
 
 - **Git colors** in Discord's palette: green for added lines, red for removed, yellow for modified, blurple for merged.
-- **Discord-style headings**: bold and a little larger, like Discord's markdown headers.
+- **Discord-style headings**: bold, like Discord's markdown headers. Text sizes stay the app's own.
 - **Typing indicator**: while Claude works, the desktop app shows Discord's three bouncing dots and "**Claude** is typing…" (or "is thinking…"); during a tool step, it shows the app's own words after Claude, such as "**Claude** · Reading preview.png…".
 - The indicator is in English by default: `/claudecord fr` switches it to French, `/claudecord en` back.
 

@@ -37,18 +37,19 @@ circle:nth-child(3) { animation-delay: 0.3s; }
 <circle cx="5" cy="7" r="3.5"/><circle cx="15" cy="7" r="3.5"/><circle cx="25" cy="7" r="3.5"/>
 </svg>`
 
-// Discord feel: flat replies, 16/22 sans-serif text, your own messages in a blurple-framed bubble.
+// Discord feel: flat replies in a sans-serif, your own messages in a blurple-framed bubble.
+// Sizes stay the app's own, so the person's text size setting keeps working.
 const STYLE: ThemeSetArgs['style'] = {
-  Text: { fontFamily: ['sans'], fontSize: 16, lineHeight: 22 },
-  Heading: { fontFamily: ['sans'], fontWeight: 'bold', fontSize: 20, lineHeight: 26, letterSpacing: 0 },
+  Text: { fontFamily: ['sans'] },
+  Heading: { fontFamily: ['sans'], fontWeight: 'bold' },
   UserMessage: {
     backgroundColor: 'bg-user-message',
     color: 'text-user-message',
     borderColor: '#5865f2',
     borderWidth: 2,
-    radius: 12,
-    paddingX: 16,
-    paddingY: 12,
+    radius: 10,
+    paddingX: 12,
+    paddingY: 8,
   },
   AssistantMessage: { paddingX: 4 },
   // Tool calls as Discord embeds: a gray card with a blurple bar down its left edge.
