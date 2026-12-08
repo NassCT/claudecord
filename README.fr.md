@@ -8,23 +8,23 @@
 
 > Projet non officiel, non affilié à Discord Inc. ni à Anthropic. Le thème reprend seulement une palette de couleurs : aucun logo, police ni illustration de Discord.
 
+## Prérequis
+
+- L'**app de bureau Claude**, dans son onglet **Code** : le thème est un plugin Claude Code, il colore donc les sessions Code. Ton offre Claude doit inclure Claude Code.
+- Il ne s'affiche pas dans un terminal : là, le plugin s'installe mais ne dessine rien.
+
 ## Installation
 
-Dans une session Claude Code (terminal) :
+1. **Dans l'app de bureau**, dans une session Code : clique sur **+** à côté de la zone de message, puis **Plugins**, **Add marketplace** avec `NassCT/claudecord`, puis **Add plugin**.
 
-```
-/plugin install claudecord --marketplace NassCT/claudecord
-```
+   Ou depuis un terminal, si la commande `claude` est installée :
 
-Depuis un shell :
+   ```
+   claude plugin install claudecord --marketplace NassCT/claudecord
+   ```
 
-```
-claude plugin install claudecord --marketplace NassCT/claudecord
-```
-
-Dans l'app desktop : clique sur **+** à côté de la zone de message, puis **Plugins**, **Add marketplace** avec `NassCT/claudecord`, puis **Add plugin**.
-
-Le thème s'applique tout seul au début de chaque session.
+2. **Ouvre une nouvelle session Code** (ou redémarre l'app). Une session déjà ouverte ne charge pas les nouveaux plugins : `/claudecord` n'y existera pas.
+3. C'est tout : le thème (Cendres) s'applique tout seul au début de chaque session. Pour en choisir un autre, voir plus bas.
 
 ## Variantes
 

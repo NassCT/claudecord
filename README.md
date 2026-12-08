@@ -8,23 +8,23 @@
 
 > Unofficial project, not affiliated with Discord Inc. or Anthropic. The theme only reuses a color palette: no Discord logo, font or artwork.
 
+## Requirements
+
+- The **Claude desktop app**, in its **Code** tab: the theme is a Claude Code plugin, so it colors Code sessions. Your Claude plan needs to include Claude Code.
+- It does not show in a terminal: there, the plugin installs but draws nothing.
+
 ## Install
 
-In a Claude Code session (terminal):
+1. **In the desktop app**, in a Code session: click **+** next to the message box, then **Plugins**, **Add marketplace** with `NassCT/claudecord`, then **Add plugin**.
 
-```
-/plugin install claudecord --marketplace NassCT/claudecord
-```
+   Or from a terminal, if the `claude` command is installed:
 
-From a shell:
+   ```
+   claude plugin install claudecord --marketplace NassCT/claudecord
+   ```
 
-```
-claude plugin install claudecord --marketplace NassCT/claudecord
-```
-
-In the desktop app: click **+** next to the message box, then **Plugins**, **Add marketplace** with `NassCT/claudecord`, then **Add plugin**.
-
-The theme applies itself at the start of every session.
+2. **Open a new Code session** (or restart the app). A session that was already open does not load new plugins: `/claudecord` will not exist there.
+3. That's it: the theme (Ash) applies itself at the start of every session. To pick another one, see below.
 
 ## Variants
 

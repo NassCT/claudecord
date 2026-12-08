@@ -1,5 +1,15 @@
 {
   "name": "claudecord",
-  "owner": { "name": "NassCT" },
-  "plugins": [{ "name": "claudecord", "source": "./" }]
+  "owner": {
+    "name": "NassCT"
+  },
+  "metadata": {
+    "description": "Claudecord: Discord's colors for the Claude app."
+  },
+  "plugins": [
+    {
+      "name": "claudecord",
+      "source": "./"
+    }
+  ]
 }

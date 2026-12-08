@@ -1,7 +1,7 @@
 {
   "name": "claudecord",
-  "version": "0.2.1",
-  "description": "A Discord-colored theme for the Claude app: blue-grey surfaces, blurple accent, flat messages. Unofficial, not affiliated with Discord.",
+  "version": "0.2.2",
+  "description": "Discord's colors for the Claude app. Pick a theme with /claudecord light, ash, dark, onyx or auto (sync with the system); /claudecord alone shows the current one. Your messages sit in a blurple-framed bubble, tool calls in embed cards, and the spinner becomes Discord's typing indicator (/claudecord fr for French). Unofficial, not affiliated with Discord.",
   "author": {
     "name": "NassCT"
   },
