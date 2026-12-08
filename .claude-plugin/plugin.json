@@ -1,0 +1,9 @@
+{
+  "name": "claudecord",
+  "version": "0.1.0",
+  "description": "Thème aux couleurs de Discord pour l'app Claude : gris bleutés, accent blurple, messages à plat. Projet non officiel, non affilié à Discord.",
+  "author": { "name": "NassCT" },
+  "license": "MIT",
+  "repository": "https://github.com/NassCT/claudecord",
+  "keywords": ["theme", "discord", "dark"]
+}
