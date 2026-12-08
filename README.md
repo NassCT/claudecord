@@ -1,47 +1,62 @@
 # Claudecord
 
-**Claude + Discord.** Un thème pour l'app Claude (desktop et mobile) aux couleurs de Discord : les mêmes gris bleutés, l'accent « blurple » et des messages à plat, pour retrouver l'ambiance d'un serveur Discord en discutant avec Claude.
+**English** · [Français](README.fr.md)
 
-> Projet non officiel, non affilié à Discord Inc. ni à Anthropic. Le thème reprend seulement une palette de couleurs : aucun logo, police ni illustration de Discord.
+![Claudecord preview: dark and light mode](docs/preview.png)
 
-## Installation
+**Claude + Discord.** A theme for the Claude app (desktop and mobile) in Discord's colors: the same blue-grey surfaces, the "blurple" accent and flat messages, so chatting with Claude feels like hanging out in a Discord server.
 
-Dans une session Claude Code (terminal) :
+> Unofficial project, not affiliated with Discord Inc. or Anthropic. The theme only reuses a color palette: no Discord logo, font or artwork.
+
+## Install
+
+In a Claude Code session (terminal):
 
 ```
 /plugin install claudecord --marketplace NassCT/claudecord
 ```
 
-Depuis un shell :
+From a shell:
 
 ```
 claude plugin install claudecord --marketplace NassCT/claudecord
 ```
 
-Dans l'app desktop : clique sur **+** à côté de la zone de message, puis **Plugins**, **Add marketplace** avec `NassCT/claudecord`, puis **Add plugin**.
+In the desktop app: click **+** next to the message box, then **Plugins**, **Add marketplace** with `NassCT/claudecord`, then **Add plugin**.
 
-Le thème s'applique tout seul au début de chaque session.
+The theme applies itself at the start of every session.
 
-## Couleurs
+## Variants
 
-| Rôle | Sombre | Clair |
-| --- | --- | --- |
-| Fond | `#1E1F22` | `#E3E5E8` |
-| Panneaux | `#2B2D31` | `#F2F3F5` |
-| Discussion | `#313338` | `#FFFFFF` |
-| Menus | `#383A40` | `#FFFFFF` |
-| Texte | `#F2F3F5` | `#060607` |
+Like Discord, Claudecord comes in four themes, plus a sync option:
 
-Accents : blurple `#5865F2`, rouge `#F23F43`, vert `#23A55A`, jaune `#F0B232`, rose `#EB459E` (aussi utilisés pour la coloration du code).
+| Command | Theme | Background | Chat |
+| --- | --- | --- | --- |
+| `/claudecord light` | Light | `#E3E5E8` | `#FFFFFF` |
+| `/claudecord ash` | Ash (default) | `#1E1F22` | `#313338` |
+| `/claudecord dark` | Dark | `#111113` | `#1C1C20` |
+| `/claudecord onyx` | Onyx (pure black, for OLED screens) | `#000000` | `#0D0D0F` |
+| `/claudecord auto` | Sync with system: Light by day, Ash by night | | |
 
-Les messages sont à plat en sans-serif 16 pt ; tes messages sont dans une carte discrète et les appels d'outils dans des encadrés façon embed.
+`/claudecord` alone shows the current choice. Your pick is kept for your next sessions. French names work too: `clair`, `cendres`, `sombre`.
 
-## Personnaliser
+Accents in every variant: blurple `#5865F2`, red `#F23F43`, green `#23A55A`, yellow `#F0B232`, pink `#EB459E` (also used for code highlighting).
 
-Modifie `hooks/palette.js` pour changer une teinte, et `hooks/register.ts` pour le style des messages.
+Replies are flat, in a 16 pt sans-serif; your own messages stand out in a blurple-framed bubble, and tool calls sit in embed-style boxes.
 
-Le thème ne s'affiche que dans les apps desktop et mobile de Claude, pas dans le terminal.
+## Details
 
-## Licence
+- **Git colors** in Discord's palette: green for added lines, red for removed, yellow for modified, blurple for merged.
+- **Discord-style headings**: bold and a little larger, like Discord's markdown headers.
+- **Typing indicator**: while Claude works, the desktop app shows Discord's three bouncing dots and "**Claude** is typing…" (or "is thinking…"); during a tool step, it shows the app's own words after Claude, such as "**Claude** · Reading preview.png…".
+- The indicator is in English by default: `/claudecord fr` switches it to French, `/claudecord en` back.
 
-MIT, voir [LICENSE](LICENSE).
+## Customize
+
+Edit `hooks/palette.js` to change a variant's colors, and `hooks/register.ts` for the message style.
+
+The theme only shows in the Claude desktop and mobile apps, not in the terminal.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
